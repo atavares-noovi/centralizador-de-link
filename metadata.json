@@ -1,0 +1,6 @@
+{
+  "name": "Portal Noovi",
+  "description": "Portal corporativo unificado para colaboradores Noovi, centralizando acessos rápidos, comunicados, calendário e tarefas.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
